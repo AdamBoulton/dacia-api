@@ -20,20 +20,22 @@
 
 ---
 
-## What It Does & Who It's For
+## Your Car. Your Rules. Go Beyond the Official App.
 
-`dacia-api` documents the exact authentication flow and live endpoints behind the **My Dacia** mobile app (`com.dacia.mydacia.one.fr`, Renault Wired / Kamereon backend) and ships a clean, **zero-dependency Python CLI** for querying your own Dacia EV (such as a Dacia Spring).
+`dacia-api` unlocks the same live backend behind the **My Dacia** mobile app (`com.dacia.mydacia.one.fr`, Renault Wired / Kamereon) and hands you a clean, **zero-dependency Python CLI** — so you own your car's data, automations, and experience instead of being locked inside the official app.
 
-It is built for:
-- **EV owners & home-automation builders** who want battery, range, charging, HVAC, and GPS telemetry in scripts, cron jobs, or Home Assistant dashboards.
-- **Developers & AI coding agents** who want concise, verified API documentation and structured `--json` CLI output without heavy SDK dependencies.
+### What You Can Build & Do With It
+- **Build custom dashboards & wall displays:** Put live battery level, range, and charge status on Home Assistant, smart-home tablets, or embedded screens.
+- **Create your own mobile app or workflow:** Design a faster, cleaner car interface tailored strictly to the features and layout you care about.
+- **Automate hands-free routines:** Trigger off-peak charging reminders, range checks, and scheduled scripts automatically via cron or webhooks.
+- **Connect AI assistants & agents:** Feed structured `--json` vehicle data into voice assistants, coding agents, or local LLMs (includes drop-in [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](SKILL.md)).
 
-### Example Capabilities
-- **Read battery & charging state:** Check live SoC percentage, estimated range, plug status, charging status, remaining charge time, and recent charge sessions with energy recovered (`kWh`).
-- **Inspect odometer & location:** Pull total mileage (`cockpit`) and last reported GPS coordinates (`location`).
-- **Monitor climate & EV schedules:** Read HVAC status/thresholds, charge-mode settings, preconditioning target temperature, weekday/weekend charge programs, and `socMin`/`socTarget` levels.
-- **Query raw Kamereon endpoints:** Send authenticated `GET` requests to any `/commerce/v1/...` path using the built-in `get` command.
-- **One-time device trust with JWT caching:** Handles Gigya e-mail TFA once per device (`gmid`/`ucid`), caches the short-lived 15-minute JWT atomically with `0o600` permissions, and auto-discovers your `MYDACIA` `accountId` and `VIN`.
+### Live API Capabilities (Read-Only Verified)
+- **Battery & charging state:** Live SoC percentage, estimated range, plug status, charging state, remaining charge time, and recent charge sessions with energy recovered (`kWh`).
+- **Climate & EV schedules:** HVAC status and thresholds, preconditioning target temperature, weekday/weekend charge programs, and `socMin`/`socTarget` levels.
+- **Location & mileage:** Total odometer mileage (`cockpit`) and last reported GPS coordinates (`location`).
+- **Raw endpoint access:** Authenticated `GET` requests to any `/commerce/v1/...` Kamereon path via `dacia-api get`.
+- **One-time device trust & JWT caching:** Handles Gigya e-mail TFA once per device (`gmid`/`ucid`), caches the 15-minute JWT atomically (`0o600`), and auto-discovers your `MYDACIA` `accountId` and `VIN`.
 
 > **Disclaimer:** Unofficial community project. Not affiliated with, endorsed by, or sponsored by Dacia or Renault Group. Use only with your own account and vehicle.
 
