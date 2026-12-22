@@ -1,0 +1,893 @@
+{
+  "cockpit": {
+    "data": {
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "fuelQuantity": 0.0,
+        "totalMileage": 5962,
+        "timestamp": "2026-12-21T15:46:57Z"
+      }
+    }
+  },
+  "battery-status": {
+    "data": {
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "timestamp": "2026-12-22T00:05:16Z",
+        "batteryLevel": 72,
+        "batteryAutonomy": 127,
+        "V2L_SystemStatusDisplay": 0,
+        "plugStatus": 0,
+        "chargingStatus": 0.0,
+        "chargingStatusLastUpdateDateTime": "2026-12-22T00:05:13Z",
+        "chargingRemainingTime": 131,
+        "chargingRemainingTimeLastUpdateDateTime": "2026-12-20T00:04:32Z"
+      }
+    }
+  },
+  "location": {
+    "data": {
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "lastUpdateTime": "2026-12-21T15:46:57Z",
+        "gpsLatitude": 52.4862,
+        "gpsLongitude": -1.8904
+      }
+    }
+  },
+  "hvac-status": {
+    "data": {
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "hvacStatus": "off",
+        "socThreshold": 30.0,
+        "lastUpdateTime": "2026-12-21T15:47:18Z"
+      }
+    }
+  },
+  "hvac-settings": {
+    "data": {
+      "type": "Car",
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "dateTime": "2026-12-22T09:29:05Z",
+        "mode": "scheduled",
+        "schedules": []
+      }
+    }
+  },
+  "charges": {
+    "data": {
+      "type": "Car",
+      "id": "UU1DBG00R00000000",
+      "attributes": {
+        "charges": [
+          {
+            "chargeStartDate": "2026-12-20T00:04:27Z",
+            "chargeEndDate": "2026-12-20T00:04:32Z",
+            "chargeEndStatus": "ok",
+            "chargeStartBatteryLevel": 84,
+            "chargeEndBatteryLevel": 84,
+            "chargeEnergyRecovered": 0.0,
+            "chargeDuration": 0
+          },
+          {
+            "chargeStartDate": "2026-12-21T00:05:21Z",
+            "chargeEndDate": "2026-12-21T00:05:26Z",
+            "chargeEndStatus": "ok",
+            "chargeStartBatteryLevel": 84,
+            "chargeEndBatteryLevel": 84,
+            "chargeEnergyRecovered": 0.0,
+            "chargeDuration": 0
+          },
+          {
+            "chargeStartDate": "2026-12-16T00:05:48Z",
+            "chargeEndDate": "2026-12-16T04:55:48Z",
+            "chargeEndStatus": "ok",
+            "chargeStartBatteryLevel": 33,
+            "chargeEndBatteryLevel": 75,
+            "chargeEnergyRecovered": 10.15,
+            "chargeDuration": 289
+          },
+          {
+            "chargeStartDate": "2026-12-19T00:04:24Z",
+            "chargeEndDate": "2026-12-19T03:44:05Z",
+            "chargeEndStatus": "ok",
+            "chargeStartBatteryLevel": 48,
+            "chargeEndBatteryLevel": 81,
+            "chargeEnergyRecovered": 7.799999,
+            "chargeDuration": 219
+          }
+        ]
+      }
+    }
+  },
+  "ev/settings": {
+    "lastSettingsUpdateTimestamp": "2026-11-23T12:34:16.079491Z",
+    "delegatedActivated": false,
+    "chargeModeRq": "SCHEDULED",
+    "chargeTimeStart": "00:05",
+    "chargeDuration": 290,
+    "preconditioningTemperature": 21.0,
+    "preconditioningHeatedStrgWheel": false,
+    "preconditioningHeatedRightSeat": false,
+    "preconditioningHeatedLeftSeat": false,
+    "programs": [
+      {
+        "programActivationStatus": true,
+        "programType": "CHARGE",
+        "programDepartureTime": "08:00",
+        "programActivationMonday": false,
+        "programActivationTuesday": false,
+        "programActivationWednesday": false,
+        "programActivationThursday": false,
+        "programActivationFriday": false,
+        "programActivationSaturday": true,
+        "programActivationSunday": true
+      },
+      {
+        "programActivationStatus": true,
+        "programType": "CHARGE_AND_PRECONDITIONING",
+        "programDepartureTime": "07:30",
+        "programActivationMonday": true,
+        "programActivationTuesday": true,
+        "programActivationWednesday": true,
+        "programActivationThursday": true,
+        "programActivationFriday": true,
+        "programActivationSaturday": false,
+        "programActivationSunday": false
+      }
+    ]
+  },
+  "ev/soc-levels": {
+    "lastEnergyUpdateTimestamp": "2026-10-09T10:17:16Z",
+    "socMin": 20,
+    "socTarget": 80
+  },
+  "vehicles": {
+    "accountId": "11111111-1111-4111-8111-111111111111",
+    "country": "GB",
+    "vehicleLinks": [
+      {
+        "brand": "DACIA",
+        "vin": "UU1DBG00R00000000",
+        "status": "ACTIVE",
+        "linkType": "USER",
+        "garageBrand": "DACIA",
+        "startDate": "2025-08-30",
+        "createdDate": "2025-08-30T11:29:28.176957Z",
+        "lastModifiedDate": "2026-12-22T09:13:24.262381Z",
+        "cancellationReason": {},
+        "preferredDealer": {
+          "dealerId": "000000000_001",
+          "dealerName": "SAMPLE MOTOR GROUP",
+          "brand": "DACIA",
+          "createdDate": "2026-12-22T09:13:24.262105686Z",
+          "lastModifiedDate": "2026-12-22T09:13:24.262105686Z"
+        },
+        "connectedDriver": {
+          "role": "MAIN_DRIVER",
+          "createdDate": "2025-08-30T13:38:17.922919Z",
+          "lastModifiedDate": "2025-08-30T13:38:17.922919Z",
+          "createdBy": "MyRenault Backend",
+          "lastModifiedBy": "MyRenault Backend"
+        },
+        "vehicleDetails": {
+          "vin": "UU1DBG00R00000000",
+          "registrationDate": "2025-08-30",
+          "firstRegistrationDate": "2025-08-30",
+          "engineType": "4DB",
+          "engineRatio": "403",
+          "modelSCR": "S1E",
+          "passToSalesDate": "2024-11-14",
+          "deliveryCountry": {
+            "code": "GB",
+            "label": "GREAT BRITAIN"
+          },
+          "family": {
+            "code": "XBG",
+            "label": "KWID EV",
+            "group": "007"
+          },
+          "tcu": {
+            "code": "AIVCT",
+            "label": "WITH AIVC CONNECTION UNIT",
+            "group": "E70"
+          },
+          "navigationAssistanceLevel": {},
+          "battery": {
+            "code": "BTDAN",
+            "label": "BTDAN BATTERY",
+            "group": "968"
+          },
+          "radioType": {
+            "code": "RA484",
+            "label": "IVI2 ACC CLASS 2HP DAB",
+            "group": "425"
+          },
+          "registrationCountry": {
+            "code": "GB"
+          },
+          "brand": {
+            "label": "DACIA"
+          },
+          "model": {
+            "code": "XBG2VE",
+            "label": "SPRING",
+            "group": "971"
+          },
+          "gearbox": {
+            "code": "BVEL",
+            "label": "ELEC.VAR.GEARBOX",
+            "group": "427"
+          },
+          "version": {
+            "code": "E3 M2 B4E1R"
+          },
+          "energy": {
+            "code": "ELEC",
+            "label": "ELECTRICITY",
+            "group": "019"
+          },
+          "bodyType": {
+            "code": "BBG",
+            "label": "HATCHBACK FOR XBG",
+            "group": "008"
+          },
+          "steeringSide": {
+            "code": "DD",
+            "label": "RIGHT-HAND DRIVE",
+            "group": "027"
+          },
+          "additionalEngineType": {
+            "code": "SSTYAD",
+            "label": "WITHOUT ADDITIONAL ENGINE TYPE",
+            "group": "948"
+          },
+          "hybridation": {
+            "code": "SSHYB",
+            "label": "NO HYBRIDISATION LEVEL",
+            "group": "956"
+          },
+          "registrationNumber": "AB12CDE",
+          "vcd": "STANDA/XBG/BBG/E3/M2/ELEC/DD/TEMP/TR4X2/DA/AFURGE/ACCLM/ABS/CA01/LAC/VT/FARBR/ELA/CPE/RET02/2RVLG/RTOL15/CEAVRH/ADAC/AIRBA2/SERIE/DRA/DRAP06/HARM01/ATAR02/SGAV02/SGAR02/OVDQH/BANAL/MILES/TPRM3/AVREPL/DECA01/ABLAVI/ESPHSA/ALAEVM/M3CA0/SOPC2C/SKTGRV/COPOR/TRSEV1/RETP03/LVAVEL/LVAREL/KTGREP/GBR01/BRA05/HSTPL/SBR05/RA484/BVEL/ASOC0/RDIF12/ISOFIX/ENPH01/HRGM01/NOATD/CHARAP/TL06A/SPRODI/SAN613/AIRBDE/ELC1/NOLSV/SSLVIT/M2024/PHAS2/SAN913/V2L00/SSTYAD/SSHYB/26K8B/BTDAN/VEC009/XBG2VE/NB024/4DB/LKA00/SKTPOU/SKTPGR/NOVTS/FDIU1/SSMAP/RCALL/FACBA1/ECOMOD/NOM2C/AIVCT/NOGSI/ITPK4/DDAWA/SMIS2/C1AH2/SPAUPA/1234Y/AEB04/ADISC/TCHA0/RRCAM/PRAIS/EGSRB",
+          "manufacturingDate": "2024-11-13",
+          "assets": [
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "mybrand_2",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_DESSUS&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_DESSUS&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "mybrand_2"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "mybrand_5",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "mybrand_5"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_car_selector",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "myb_car_selector"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_car_page_dashboard",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "myb_car_page_dashboard"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_program_settings_page",
+              "renditions": [],
+              "viewPointInLowerCase": "myb_program_settings_page"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_plug_and_charge_activation",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_RIGHT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_RIGHT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "myb_plug_and_charge_activation"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_plug_and_charge_my_car",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "myb_plug_and_charge_my_car"
+            },
+            {
+              "assetType": "PICTURE",
+              "viewpoint": "myb_top_view",
+              "renditions": [
+                {
+                  "resolutionType": "ONE_MYRENAULT_SMALL",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_TOP&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+                },
+                {
+                  "resolutionType": "ONE_MYRENAULT_LARGE",
+                  "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_TOP&profile=HELIOS_OWNERSERVICES_LARGE"
+                }
+              ],
+              "viewPointInLowerCase": "myb_top_view"
+            }
+          ],
+          "yearsOfMaintenance": 12,
+          "connectivityTechnology": "NONE",
+          "easyConnectStore": true,
+          "electrical": true,
+          "deliveryDate": "2025-09-02",
+          "retrievedFromDhs": false,
+          "engineEnergyType": "ELEC",
+          "radioCode": "",
+          "premiumSubscribed": false,
+          "batteryType": "NMC",
+          "geographicalDeliveryArea": {
+            "code": "ENPH01",
+            "label": "PRODUCT ENVELOPE H01 EUROPE",
+            "group": "513"
+          }
+        }
+      }
+    ]
+  },
+  "details": {
+    "vin": "UU1DBG00R00000000",
+    "registrationDate": "2025-08-30",
+    "firstRegistrationDate": "2025-08-30",
+    "engineType": "4DB",
+    "engineRatio": "403",
+    "modelSCR": "S1E",
+    "passToSalesDate": "2024-11-14",
+    "deliveryCountry": {
+      "code": "GB",
+      "label": "GREAT BRITAIN"
+    },
+    "family": {
+      "code": "XBG",
+      "label": "KWID EV",
+      "group": "007"
+    },
+    "tcu": {
+      "code": "AIVCT",
+      "label": "WITH AIVC CONNECTION UNIT",
+      "group": "E70"
+    },
+    "navigationAssistanceLevel": {},
+    "battery": {
+      "code": "BTDAN",
+      "label": "BTDAN BATTERY",
+      "group": "968"
+    },
+    "radioType": {
+      "code": "RA484",
+      "label": "IVI2 ACC CLASS 2HP DAB",
+      "group": "425"
+    },
+    "registrationCountry": {
+      "code": "GB"
+    },
+    "brand": {
+      "label": "DACIA"
+    },
+    "model": {
+      "code": "XBG2VE",
+      "label": "SPRING",
+      "group": "971"
+    },
+    "gearbox": {
+      "code": "BVEL",
+      "label": "ELEC.VAR.GEARBOX",
+      "group": "427"
+    },
+    "version": {
+      "code": "E3 M2 B4E1R"
+    },
+    "energy": {
+      "code": "ELEC",
+      "label": "ELECTRICITY",
+      "group": "019"
+    },
+    "bodyType": {
+      "code": "BBG",
+      "label": "HATCHBACK FOR XBG",
+      "group": "008"
+    },
+    "steeringSide": {
+      "code": "DD",
+      "label": "RIGHT-HAND DRIVE",
+      "group": "027"
+    },
+    "registrationNumber": "AB12CDE",
+    "vcd": "STANDA/XBG/BBG/E3/M2/ELEC/DD/TEMP/TR4X2/DA/AFURGE/ACCLM/ABS/CA01/LAC/VT/FARBR/ELA/CPE/RET02/2RVLG/RTOL15/CEAVRH/ADAC/AIRBA2/SERIE/DRA/DRAP06/HARM01/ATAR02/SGAV02/SGAR02/OVDQH/BANAL/MILES/TPRM3/AVREPL/DECA01/ABLAVI/ESPHSA/ALAEVM/M3CA0/SOPC2C/SKTGRV/COPOR/TRSEV1/RETP03/LVAVEL/LVAREL/KTGREP/GBR01/BRA05/HSTPL/SBR05/RA484/BVEL/ASOC0/RDIF12/ISOFIX/ENPH01/HRGM01/NOATD/CHARAP/TL06A/SPRODI/SAN613/AIRBDE/ELC1/NOLSV/SSLVIT/M2024/PHAS2/SAN913/V2L00/SSTYAD/SSHYB/26K8B/BTDAN/VEC009/XBG2VE/NB024/4DB/LKA00/SKTPOU/SKTPGR/NOVTS/FDIU1/SSMAP/RCALL/FACBA1/ECOMOD/NOM2C/AIVCT/NOGSI/ITPK4/DDAWA/SMIS2/C1AH2/SPAUPA/1234Y/AEB04/ADISC/TCHA0/RRCAM/PRAIS/EGSRB",
+    "manufacturingDate": "2024-11-13",
+    "assets": [
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "mybrand_2",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_DESSUS&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_DESSUS&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "mybrand_2"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "mybrand_5",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "mybrand_5"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_car_selector",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=RSITE&bookmark=EXT_34_AV&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "myb_car_selector"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_car_page_dashboard",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "myb_car_page_dashboard"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_program_settings_page",
+        "renditions": [],
+        "viewPointInLowerCase": "myb_program_settings_page"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_plug_and_charge_activation",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_RIGHT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_RIGHT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "myb_plug_and_charge_activation"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_plug_and_charge_my_car",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_SIDE&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "myb_plug_and_charge_my_car"
+      },
+      {
+        "assetType": "PICTURE",
+        "viewpoint": "myb_top_view",
+        "renditions": [
+          {
+            "resolutionType": "ONE_MYRENAULT_SMALL",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_TOP&profile=HELIOS_OWNERSERVICES_SMALL_V2"
+          },
+          {
+            "resolutionType": "ONE_MYRENAULT_LARGE",
+            "url": "https://3dv.renault.com/ImageFromBookmark?configuration=BBG%2FE3%2FDD%2FCA01%2FRET02%2FRTOL15%2FDRAP06%2FSGAR02%2FOVDQH%2FDECA01%2FRETP03%2FLVAREL%2FBRA05%2FRA484%2FRDIF12%2FENPH01%2FSAN613%2FM2024%2FRCALL%2FITPK4%2FDDAWA%2FSPAUPA%2FRRCAM&databaseId=22e5a0af-b91c-4dae-8c98-299ff8dc0551&bookmarkSet=CARPICKER&bookmark=EXT_LEFT_TOP&profile=HELIOS_OWNERSERVICES_LARGE"
+          }
+        ],
+        "viewPointInLowerCase": "myb_top_view"
+      }
+    ],
+    "yearsOfMaintenance": 12,
+    "preferredDealer": {
+      "dealerId": "000000000_001",
+      "dealerName": "SAMPLE MOTOR GROUP",
+      "brand": "DACIA",
+      "createdDate": "2026-12-22T09:13:24.262105686Z",
+      "lastModifiedDate": "2026-12-22T09:13:24.262105686Z"
+    },
+    "deliveryDate": "2025-09-02",
+    "retrievedFromDhs": false,
+    "radioCode": "",
+    "premiumSubscribed": false,
+    "batteryType": "NMC",
+    "geographicalDeliveryArea": {
+      "code": "ENPH01",
+      "label": "PRODUCT ENVELOPE H01 EUROPE",
+      "group": "513"
+    }
+  },
+  "contracts": [
+    {
+      "code": "72",
+      "conditions": [
+        {
+          "endDate": "2029-08-29",
+          "maximumMileage": 48000,
+          "mileageUnit": "ml",
+          "startDate": "2025-08-30",
+          "unlimitedMileage": false
+        }
+      ],
+      "contractId": "0000000001",
+      "durationMonths": 47,
+      "endDate": "2029-08-29",
+      "extendable": false,
+      "group": "Service_Plan",
+      "groupLabel": "Service plan",
+      "startDate": "2025-08-30",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "subCode": "14",
+      "description": "MYREV+MOT NC FIN RETAIL DZ",
+      "type": "WARRANTY_MAINTENANCE_CONTRACTS"
+    },
+    {
+      "code": "13590",
+      "conditions": [
+        {
+          "endDate": "2055-08-29",
+          "mileageUnit": "ml",
+          "startDate": "2025-08-29"
+        }
+      ],
+      "contractId": "d0970f42-e460-43d6-87a4-ceccacfb9793",
+      "contextualOffers": [
+        {
+          "id": 56154,
+          "version": "1.0.53",
+          "eventDateTime": "2025-08-29T12:20:31.831Z",
+          "subscriptionChannel": "SSA"
+        }
+      ],
+      "durationMonths": 360,
+      "endDate": "2055-08-29",
+      "manager": "CNR",
+      "subscriptionDateTime": "2025-08-29T12:20:31.831",
+      "salesOption": "CASH",
+      "startDate": "2025-08-29",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "emergency call compatible with 2G/3G",
+      "type": "CONNECTED_SERVICES",
+      "connectivityType": "DIG"
+    },
+    {
+      "code": "15163",
+      "currency": "GBP",
+      "conditions": [
+        {
+          "endDate": "2033-08-29",
+          "mileageUnit": "ml",
+          "startDate": "2025-08-29"
+        }
+      ],
+      "contractId": "1c78c5de-436e-43f7-86fb-65f61a974211",
+      "contextualOffers": [
+        {
+          "id": 69443,
+          "version": "1.5.44",
+          "eventDateTime": "2025-08-29T12:20:32.630Z",
+          "subscriptionChannel": "SSA"
+        }
+      ],
+      "durationMonths": 96,
+      "endDate": "2033-08-29",
+      "manager": "CNR",
+      "price": "0.00",
+      "pricePse": "0.00",
+      "pricePdu": "0.00",
+      "pricePnc": "0.00",
+      "preTaxPrice": "0.00",
+      "subscriptionDateTime": "2025-08-29T12:20:32.63",
+      "salesOption": "CASH",
+      "startDate": "2025-08-29",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Pack Remote control",
+      "type": "CONNECTED_SERVICES",
+      "connectivityType": "DIG"
+    },
+    {
+      "code": "15189",
+      "currency": "GBP",
+      "conditions": [
+        {
+          "endDate": "2033-08-29",
+          "mileageUnit": "ml",
+          "startDate": "2025-08-29"
+        }
+      ],
+      "contractId": "12cdfbc5-17a5-4999-8739-85da900edafa",
+      "contextualOffers": [
+        {
+          "id": 69428,
+          "version": "1.0.49",
+          "eventDateTime": "2025-08-29T12:20:46.841Z",
+          "subscriptionChannel": "SSA"
+        }
+      ],
+      "durationMonths": 96,
+      "endDate": "2033-08-29",
+      "manager": "CNR",
+      "price": "0.00",
+      "pricePse": "0.00",
+      "pricePdu": "0.00",
+      "pricePnc": "0.00",
+      "preTaxPrice": "0.00",
+      "subscriptionDateTime": "2025-08-29T12:20:46.841",
+      "salesOption": "CASH",
+      "startDate": "2025-08-29",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Connected Navigation",
+      "type": "CONNECTED_SERVICES",
+      "connectivityType": "NOCON"
+    },
+    {
+      "code": "15019",
+      "currency": "GBP",
+      "conditions": [
+        {
+          "endDate": "2039-08-29",
+          "mileageUnit": "ml",
+          "startDate": "2025-08-29"
+        }
+      ],
+      "contractId": "58830538-8d10-4669-87bc-d1a4883238e9",
+      "contextualOffers": [
+        {
+          "id": 68942,
+          "version": "1.0.50",
+          "eventDateTime": "2025-08-29T12:20:47.255Z",
+          "subscriptionChannel": "SSA"
+        }
+      ],
+      "durationMonths": 168,
+      "endDate": "2039-08-29",
+      "manager": "CNR",
+      "price": "0.00",
+      "pricePse": "0.00",
+      "pricePdu": "0.00",
+      "pricePnc": "0.00",
+      "preTaxPrice": "0.00",
+      "subscriptionDateTime": "2025-08-29T12:20:47.255",
+      "salesOption": "CASH",
+      "startDate": "2025-08-29",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Traffic sign recognition with speed alert",
+      "type": "CONNECTED_SERVICES",
+      "connectivityType": "NOCON"
+    },
+    {
+      "code": "14459",
+      "conditions": [
+        {
+          "endDate": "2030-08-29",
+          "mileageUnit": "ml",
+          "startDate": "2025-08-29"
+        }
+      ],
+      "contractId": "f2b8e75b-dabd-42dc-8cb1-33c7fe233358",
+      "contextualOffers": [
+        {
+          "id": 65311,
+          "version": "1.0.60",
+          "eventDateTime": "2025-08-29T12:21:04.289Z",
+          "subscriptionChannel": "SSA"
+        }
+      ],
+      "durationMonths": 60,
+      "endDate": "2030-08-29",
+      "manager": "CNR",
+      "subscriptionDateTime": "2025-08-29T12:21:04.289",
+      "salesOption": "CASH",
+      "startDate": "2025-08-29",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Auto updates",
+      "type": "CONNECTED_SERVICES",
+      "connectivityType": "NOCON"
+    },
+    {
+      "code": "AssistanceWarranty",
+      "conditions": [
+        {
+          "endDate": "2028-09-01",
+          "maximumMileage": 60000,
+          "mileageUnit": "ml",
+          "unlimitedMileage": false
+        }
+      ],
+      "durationMonths": 36,
+      "endDate": "2028-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Roadside Assistance",
+      "type": "WARRANTY"
+    },
+    {
+      "code": "GMPeWarranty",
+      "conditions": [
+        {
+          "endDate": "2028-09-01",
+          "maximumMileage": 60000,
+          "mileageUnit": "ml",
+          "unlimitedMileage": false
+        }
+      ],
+      "durationMonths": 36,
+      "endDate": "2028-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Electric Motor warranty",
+      "type": "WARRANTY"
+    },
+    {
+      "code": "BatteryWarranty",
+      "conditions": [
+        {
+          "endDate": "2027-09-01",
+          "mileageUnit": "ml",
+          "unlimitedMileage": true
+        },
+        {
+          "endDate": "2033-09-01",
+          "maximumMileage": 100000,
+          "mileageUnit": "ml",
+          "unlimitedMileage": false
+        }
+      ],
+      "durationMonths": 96,
+      "endDate": "2033-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Battery warranty",
+      "type": "WARRANTY"
+    },
+    {
+      "code": "CorrosionWarranty",
+      "conditions": [
+        {
+          "endDate": "2031-09-01",
+          "mileageUnit": "ml",
+          "unlimitedMileage": true
+        }
+      ],
+      "durationMonths": 72,
+      "endDate": "2031-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Corrosion warranty",
+      "type": "WARRANTY"
+    },
+    {
+      "code": "PaintingWarranty",
+      "conditions": [
+        {
+          "endDate": "2027-09-01",
+          "mileageUnit": "ml",
+          "unlimitedMileage": true
+        }
+      ],
+      "durationMonths": 24,
+      "endDate": "2027-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Paintwork warranty",
+      "type": "WARRANTY"
+    },
+    {
+      "code": "ManufacturerWarranty",
+      "conditions": [
+        {
+          "endDate": "2028-09-01",
+          "maximumMileage": 60000,
+          "mileageUnit": "ml",
+          "unlimitedMileage": false
+        }
+      ],
+      "durationMonths": 36,
+      "endDate": "2028-09-01",
+      "status": "ACTIVE",
+      "statusLabel": "Active",
+      "description": "Manufacturer warranty",
+      "type": "WARRANTY"
+    }
+  ],
+  "alerts": [],
+  "recall-notifications": {
+    "_status": 400,
+    "body": "{\"error_reference\":\"FUNCTIONAL\",\"errors\":[{\"errorCode\":\"err.func.wired.missingRequestParam\",\"errorMessage\":\"must be present\"}],\"messages\":[{\"code\":\"err.func.wir"
+  }
+}
