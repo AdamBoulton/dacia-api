@@ -1,0 +1,82 @@
+{
+  "cockpit": {
+    "fuelQuantity": 0.0,
+    "totalMileage": 12450,
+    "timestamp": "2026-12-22T09:00:00Z"
+  },
+  "battery-status": {
+    "timestamp": "2026-12-22T09:00:00Z",
+    "batteryLevel": 78,
+    "batteryAutonomy": 134,
+    "V2L_SystemStatusDisplay": 0,
+    "plugStatus": 0,
+    "chargingStatus": 0.0,
+    "chargingStatusLastUpdateDateTime": "2026-12-22T08:59:55Z",
+    "chargingRemainingTime": 95
+  },
+  "location": {
+    "lastUpdateTime": "2026-12-22T09:00:00Z",
+    "gpsLatitude": 51.5074,
+    "gpsLongitude": -0.1278
+  },
+  "hvac-status": {
+    "hvacStatus": "off",
+    "socThreshold": 30.0,
+    "lastUpdateTime": "2026-12-22T09:00:00Z"
+  },
+  "hvac-settings": {
+    "dateTime": "2026-12-22T09:00:00Z",
+    "mode": "scheduled",
+    "schedules": []
+  },
+  "charges": {
+    "charges": [
+      {
+        "chargeStartDate": "2026-12-19T00:05:00Z",
+        "chargeEndDate": "2026-12-19T03:45:00Z",
+        "chargeEndStatus": "ok",
+        "chargeStartBatteryLevel": 45,
+        "chargeEndBatteryLevel": 80,
+        "chargeEnergyRecovered": 8.4,
+        "chargeDuration": 220
+      }
+    ]
+  },
+  "ev-settings": {
+    "lastSettingsUpdateTimestamp": "2026-12-01T12:00:00Z",
+    "delegatedActivated": false,
+    "chargeModeRq": "SCHEDULED",
+    "chargeTimeStart": "00:05",
+    "chargeDuration": 290,
+    "preconditioningTemperature": 21.0,
+    "preconditioningHeatedStrgWheel": false,
+    "preconditioningHeatedRightSeat": false,
+    "preconditioningHeatedLeftSeat": false,
+    "programs": [
+      {
+        "programActivationStatus": true,
+        "programType": "CHARGE_AND_PRECONDITIONING",
+        "programDepartureTime": "07:30",
+        "programActivationMonday": true,
+        "programActivationTuesday": true,
+        "programActivationWednesday": true,
+        "programActivationThursday": true,
+        "programActivationFriday": true,
+        "programActivationSaturday": false,
+        "programActivationSunday": false
+      }
+    ]
+  },
+  "ev-soc-levels": {
+    "lastEnergyUpdateTimestamp": "2026-12-01T12:00:00Z",
+    "socMin": 20,
+    "socTarget": 80
+  },
+  "_meta": {
+    "synthetic": true,
+    "vin": "UU1DBG00000000001",
+    "registrationNumber": "AB25CDE",
+    "accountId": "00000000-0000-4000-8000-000000000001",
+    "dealerName": "EXAMPLE DEALER UK"
+  }
+}
